@@ -21,9 +21,26 @@ Now you're all set, and you can start editing content!
 
 ## Local Development
 
-Clone this repository, and run `yarn` or `npm install` from the new folder to install all required dependencies.
+Use Node.js 16 (pinned in `.nvmrc`) and Yarn 1.22.17. With those versions active, install the locked dependencies and start the development server:
 
-Then start the development server with `yarn start` or `npm start`.
+```sh
+yarn install --frozen-lockfile
+yarn start
+```
+
+Keep real `.env` files and credentials untracked. Only `.env.example` with non-secret defaults may be committed.
+
+## Verification
+
+Run ESLint and the production Webpack build together:
+
+```sh
+yarn check:assets
+```
+
+This command performs local static checks only; it does not deploy the site or record Cypress results.
+
+Run `yarn build` for the complete site build, including Hugo. The locked `hugo-bin` dependency installs Hugo 0.110.0 during dependency installation.
 
 ## Testing
 

@@ -6,5 +6,10 @@ yarn-error.log
 .netlify/
 .hugo_build.lock
 
-cypress/videos
-cypress/screenshots
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+.env
+.env.*
+!.env.example
